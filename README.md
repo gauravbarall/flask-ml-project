@@ -2,6 +2,8 @@
 
 A lightweight web application that predicts **flight prices** using a trained **Random Forest Regression** model and **Flask**.
 
+Try the app online: [Flight Price Prediction Web App](https://flight-price-prediction-project-zp6a.onrender.com)
+
 ## Overview
 
 End users can input values through a web form and receive real-time predictions from a trained model.
