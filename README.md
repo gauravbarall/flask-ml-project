@@ -14,6 +14,7 @@ End users can input values through a web form and receive real-time predictions 
 - `model_train.ipynb` – Notebook used to train the model  
 - `model.joblib` – Trained Random Forest Regression model  
 - `app.py` – Flask backend  
+- `forms.py` – WTForms definitions for the input form  
 - `templates/` – Minimal HTML frontend  
 - `requirements.txt` – Python dependencies
 
